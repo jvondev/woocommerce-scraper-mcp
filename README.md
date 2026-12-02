@@ -1,6 +1,6 @@
 # woocommerce-scraper-mcp
 
-MCP server for extracting WooCommerce product catalogs, variants, and WordPress plugins via Apify.
+MCP server for WooCommerce product catalogs, variants, and WordPress plugins via Apify.
 
 - Actor page & pricing: [jvon/woocommerce-scraper](https://apify.com/jvon/woocommerce-scraper)
 - Transport: Apify Standby HTTP with async run fallback
