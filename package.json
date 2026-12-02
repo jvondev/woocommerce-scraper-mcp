@@ -1,0 +1,33 @@
+{
+  "name": "woocommerce-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for extracting WooCommerce product catalogs, variants, and WordPress plugins via Apify.",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "woocommerce-scraper-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "lib",
+    "mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "ai-agents",
+    "woocommerce",
+    "wordpress",
+    "ecommerce",
+    "catalog"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jvondev/woocommerce-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/jvon/woocommerce-scraper"
+}

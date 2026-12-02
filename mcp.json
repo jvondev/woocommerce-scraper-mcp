@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "woocommerce-scraper-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "woocommerce-scraper-mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
